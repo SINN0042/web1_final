@@ -48,3 +48,23 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+
+/*******************************
+		General Styles
+ ******************************/
+
+ p, h1, h2, h3, h4, h5, h6 {
+	font-family: "Open Sans", sans-serif;
+	font-color: #222;
+}
+a {
+	text-decoration: none;
+	font-family: "Open Sans", sans-serif;
+	font-color: #222;
+}
+a:hover {
+	font-color: #c78c06;
+}
+/*******************************
+		Mobile First Styles
+********************************/
