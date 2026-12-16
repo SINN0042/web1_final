@@ -251,7 +251,44 @@ main p {
 	border: 1px solid #c78c06;
 	background-color: rgba(0, 0, 0, 0.5);
 }
-
+/* starting team section css */
+#team {
+	padding: 1rem;
+}
+#team img {
+	width: 100%;
+	display: block;
+}
+/* add background color to text */
+.john-text, .bob-text {
+	background-color: #ffe6ac;
+	padding: 1rem;
+	margin-bottom: 1rem;
+}
+#team h3 {
+	padding: 0 0 0.5rem 0;
+}
+#team h4 {
+	font-weight: bold;
+}
+#team hr {
+	border: 1px solid #c78c06;
+}
+/* start contact section css */
+.contact-container {
+	padding: 1rem;
+}
+#contactus form {
+	display: flex;
+	flex-direction: column;
+}
+#contactus input, #contactus textarea {
+	font-family: "Open Sans", sans-serif;
+	font-size: 1rem;
+	padding: 0.5rem;
+	margin: 0.5rem 0;
+	border: 1px solid #888;
+}
 /*******************************
 		computer styles
 ********************************/
