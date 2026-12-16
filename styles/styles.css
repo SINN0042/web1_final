@@ -350,15 +350,25 @@ footer p {
 		display: flex;
 		align-items: center;
 		/* AI prompt on how to realign header: how to make flex put the logo, nav and search in one row. max-width and auto margins center that row without narrowing the dark background. */
-		justify-content: space-between;
 		gap: 1rem;
-		padding: 2rem 1rem;
+		padding: 2rem 2rem;
 	}
 	.logo {
 		background-color: #222;
 	}
 	nav {
 		display: flex;
-		justify-content: space-evenly;
 	}
+	nav a {
+    padding: 1rem;
+	}
+	.search-bar {
+		margin-left: auto;
+	}
+	/* earch ba too big fix desktop banner height and larger heading to match the wider mockup. The text box is centered inside the grid */
+	.search-bar input, .search-bar button {
+		padding: 3px;
+	}
+	/* starts home */
+	
 	}
