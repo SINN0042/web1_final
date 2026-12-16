@@ -441,7 +441,23 @@ footer p {
 	#vision a {
 		padding: 2rem;
 	}
-	
+	/* startin teem */
+	.team-container {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+	}
+	.john-text, .bob-text {
+		margin-bottom: 0;
+	}
+	/* invert the grid */
+		.bob-image {
+		grid-column: 2;
+		grid-row: 2;
+	}
+	.bob-text {
+		grid-column: 1;
+		grid-row: 2;
+	}
 
 
 }
