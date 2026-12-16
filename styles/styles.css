@@ -192,7 +192,21 @@ main p {
 	display: inline-block;
 	padding: 1.5rem;
 }
-
+/* i want to make yellow background and margin now apply to each entire service card rather than the whole section. */
+.service-container article {
+	background-color: #ffe6ac;
+	margin-bottom: 1rem;
+	padding-bottom: 1rem;
+}
+/* yay it worked the way i wanted*/
+/* make images fill page */
+#services img {
+	width: 100%;
+	display: block;
+}
+#services article h3, #services article p {
+	padding-left: 1rem;
+	padding-right: 1rem;
 /*******************************
 		computer styles
 ********************************/
