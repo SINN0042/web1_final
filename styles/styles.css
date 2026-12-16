@@ -370,5 +370,49 @@ footer p {
 		padding: 3px;
 	}
 	/* starts home */
-	
+	#home {
+		height: 620px;
+		grid-template-rows: minmax(0, 1fr);
 	}
+	.header {
+		width: 100%;
+		max-width: 1200px;
+		box-sizing: border-box;
+		justify-self: center;
+		padding: 2rem 1rem;
+	}
+	/* i was going to change all the font sizes for desktop but i ting it looks great like this, looks like the example */
+	/* adds divs in html in about us section to make it easier for me */
+	.about-us-container {
+		max-width: 1200px;
+		margin: 0 auto;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1rem;
+	}
+	.about-us-image {
+		height: 100%;
+		object-fit: cover;
+	}
+	#aboutus h2 {
+		padding-top: 0;
+	}
+	/* i noticed my about us was overlapping the banner could understand how to fix it so i asked ai this: it told me to use: grid-template-rows: minmax(0, 1fr);*/
+	#services, #team, .contact-container {
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+	/* ^^^to keep the main content centered^^^ */
+	/* making six equal columns with both rows in same grid */
+	.service-container {
+		display: grid;
+		grid-template-columns: repeat(6, 1fr);
+		gap: 1rem;
+	}
+	.digital, .marketing {
+		grid-column: span 3;
+	}
+	.video, .web, .print {
+		grid-column: span 2;
+	}
+}
