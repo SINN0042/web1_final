@@ -289,6 +289,57 @@ main p {
 	margin: 0.5rem 0;
 	border: 1px solid #888;
 }
+/* form  has own box for text ill add the label in seperatly to change that mistake*/
+#contactus label {
+	font-family: "Open Sans", sans-serif;
+	font-size: 1rem;  
+}
+
+#contactus textarea {
+	height: 130px;
+}
+#contactus button {
+	background-color: #222;
+	color: #c78c06;
+	font-size: 1.25rem;
+	border: 0;
+	align-self: flex-start;
+	margin: 1rem 0;
+}
+/* making width 100% fills the section, and the cell borders and padding separate the days and hours. */
+#hours table {
+	width: 100%;
+	margin-bottom: 1rem;
+}
+#hours th, #hours td {
+	border: 1px solid #222;
+	padding: 1rem;
+}
+#map iframe {
+	width: 100%;
+	height: 450px;
+}
+/* AI note that i asked about computer styles for footer lining up with both mobile and computer styles: the footer background fills the screen while the paragraphs have a max-width to line up with desktop content. (it didnt really help but i put it in here anyway because i asked)*/
+footer {
+	background-color: #222;
+	padding: 1rem;
+}
+footer p {
+	color: #c78c06;
+	line-height: 1.5;
+	padding: 0.5rem 0;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+/* fix table fonts */
+#hours th, #hours td {
+    border: 1px solid #222;
+    padding: 1rem;
+    font-family: "Open Sans", sans-serif;
+}
+#hours th {
+    background-color: #ffe6ac;
+}
 /*******************************
 		computer styles
 ********************************/
