@@ -415,4 +415,33 @@ footer p {
 	.video, .web, .print {
 		grid-column: span 2;
 	}
+	/* keeping the card contents stacked. margin-top to push the button down so buttons line up within a row. */
+	.service-container article {
+		margin-bottom: 0;
+		display: flex;
+		flex-direction: column;
+	}
+	#services article a {
+		display: block;
+		text-align: center;
+		margin-top: auto;
+		padding: 2.5rem 1rem;
+	}
+	/* making image take up full screen but limiting text to 1200px */
+	#vision {
+		min-height: 300px;
+		margin-top: 1rem;
+	}
+	.vision-text {
+		width: 100%;
+		max-width: 1200px;
+		box-sizing: border-box;
+		justify-self: center;
+	}
+	#vision a {
+		padding: 2rem;
+	}
+	
+
+
 }
