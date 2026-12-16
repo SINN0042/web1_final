@@ -344,3 +344,21 @@ footer p {
 		computer styles
 ********************************/
 @media screen and (min-width: 760px) {
+	.header-container {
+		max-width: 1200px;
+		margin: 0 auto;
+		display: flex;
+		align-items: center;
+		/* AI prompt on how to realign header: how to make flex put the logo, nav and search in one row. max-width and auto margins center that row without narrowing the dark background. */
+		justify-content: space-between;
+		gap: 1rem;
+		padding: 2rem 1rem;
+	}
+	.logo {
+		background-color: #222;
+	}
+	nav {
+		display: flex;
+		justify-content: space-evenly;
+	}
+	}
