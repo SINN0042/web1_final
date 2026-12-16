@@ -52,7 +52,9 @@ table {
 /*******************************
 		General Styles
  ******************************/
-
+header {
+	background-color: #222;
+}
  h2 {
 	font-family: "Open Sans", sans-serif;
 	color: black;
@@ -166,7 +168,6 @@ header p {
 #aboutus {
 	background-color: #ffe6ac;
 	padding: 1rem;
-	
 }
 .about-us-image {
 	width: 100%;
@@ -175,14 +176,24 @@ header p {
 #services {
 	background-color: white;
 	padding: 1rem;
-	
 }
-
-
-
-
+/* change line height because looks better to me */
+main p {
+	line-height: 1.5;
+	margin-bottom: 1rem;
+}
+.header h1, .header p {
+	padding: 0;
+}
+/* make connect button look like a button */
+.header a {
+	background-color: #c78c06;
+	color: #222;
+	display: inline-block;
+	padding: 1.5rem;
+}
 
 /*******************************
 		computer styles
 ********************************/
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 760px) {
