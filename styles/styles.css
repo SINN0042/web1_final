@@ -53,7 +53,21 @@ table {
 		General Styles
  ******************************/
 
- p, h1, h2, h3, h4, h5, h6 {
+ h2 {
+	font-family: "Open Sans", sans-serif;
+	color: black;
+	font-size: 2rem;
+	font-weight: bold;
+	padding : 1rem 0;
+ }
+ h3 {
+	font-family: "Open Sans", sans-serif;
+	color: black;
+	font-size: 1.5rem;
+	font-weight: bold;
+	padding : 1rem 0;
+ }
+ p, h1, h4, h5, h6 {
 	font-family: "Open Sans", sans-serif;
 	color: #222;
 }
@@ -149,6 +163,23 @@ header p {
 	line-height: 1.5;
 	margin: 0 0 1rem 0;
 }
+#aboutus {
+	background-color: #ffe6ac;
+	padding: 1rem;
+	
+}
+.about-us-image {
+	width: 100%;
+	display: block;
+}
+#services {
+	background-color: white;
+	padding: 1rem;
+	
+}
+
+
+
 
 
 /*******************************
