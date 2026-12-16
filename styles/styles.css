@@ -111,6 +111,45 @@ input::placeholder {
     padding: 10px;
     cursor: pointer;
 }
+/* 
+Starts Home page css
+*/
+
+#home {
+	display :grid;
+	grid-template-columns: 1fr;
+}
+.main-banner {
+	grid-column: 1;
+	grid-row: 1;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.header {
+	grid-column: 1;
+	grid-row: 1;
+	align-self: center;
+	/* find how to translute color with ai: its on the scroll thing oops. */
+	background-color: rgba(0, 0, 0, 0.5);
+	color: white;
+	padding: 2rem;
+}
+.header h1, header p {
+	color: white;
+	padding: 1rem;
+}
+.header h1 {
+	font-size: 3.5rem;
+	font-weight: bold;
+	/* ai prompt find how to change the space beteen lines properly and propertt: how to fix margin and space between text the right way with css? answer: use line-height */
+	line-height: 1.5;
+}
+header p {
+	line-height: 1.5;
+	margin: 0 0 1rem 0;
+}
+
 
 /*******************************
 		computer styles
