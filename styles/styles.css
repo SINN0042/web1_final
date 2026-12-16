@@ -60,11 +60,59 @@ table {
 a {
 	text-decoration: none;
 	font-family: "Open Sans", sans-serif;
-	color: #222;
-}
-a:hover {
 	color: #c78c06;
+}
+a:hover, a:active {
+	color: #222;
+	background-color: #c78c06;
 }
 /*******************************
 		Mobile First Styles
 ********************************/
+.header-container {
+	background-color: #222;
+	padding: 1rem;
+	display: grid;
+
+}
+.logo {
+	background-color: #c78c06;
+	grid-column: 1 / -1;
+}
+nav {
+	text-align: center;
+	display: grid;
+}
+nav a {
+	padding: 1rem;
+}
+/* ai prompt to add search placeholder styling inside the search bar: add placeholder text for search form. with search lebel inside. use input::placeholder and #222 color.  */
+input::placeholder {
+	color: #565656;
+}
+.search-bar label {
+	display: none;
+}
+.search-bar {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	padding: 10px 0;
+}
+.search-bar input, .search-bar button {
+	padding: 10px;
+	font-size: 1rem;
+
+}
+/* I asked chat gpt to help with button styling because theres an image of a magnifying glass but no image in the provided ones that I could use. chat gpt made an svg button for me: ai prompt: my teacher wants this as the search button but didnt provide it as an image. what do i do? */
+.search-bar button {
+    background-color: #222;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/*******************************
+		computer styles
+********************************/
+@media screen and (min-width: 768px) {

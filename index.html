@@ -14,7 +14,10 @@
  <!-- Ai prompt to remove all the <br> tags: Only remove br tags... all of them need to be gone. -->
 <body>
     <header>
+        <div class="header-container">
+            <div class="logo">
         <img src="images/logo.png" alt="logo"/>
+            </div>
     <nav>
     <a href="#home">Home</a>
     <a href="#aboutus">About Us</a>
@@ -23,12 +26,21 @@
     <a href="#contactus">Contact</a>
 </nav>
 <!-- Todo: define search action later. ran through html checker, says error because no action but i define it later -->
-<form action="" method="post">
+<form class="search-bar" action="" method="post">
     <label for="search">Search</label>
-    <input type="text" id="search" name="search" required>
-    <button type="submit">Search</button>
-</form>
+    <input type="text" id="search" name="search" placeholder="Search" required>
+ <!-- I asked chat gpt to help with button styling because theres an image of a magnifying glass but no image in the provided ones that I could use. chat gpt made an svg button for me: ai prompt: my teacher wants this as the search button but didnt provide it as an image. what do i do? */ -->
 
+<button type="submit" aria-label="Search">
+    <svg width="24" height="24" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7"
+            fill="none" stroke="currentColor" stroke-width="2"/>
+        <line x1="15" y1="15" x2="22" y2="22"
+            stroke="currentColor" stroke-width="4"/>
+    </svg>
+</button>
+</form>
+        </div>
 <section id="home">
     <!-- Todo: positioning to be done by css later -->
     <img alt="mainbanner office space" src="images/main-banner.jpg" />
